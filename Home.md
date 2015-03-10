@@ -5,8 +5,10 @@ The idea is to develop conference-voice system for indoor spaces to allow users 
 ## Staffing
 
 Dmytro Arbuzin 			415158 	dmytro.arbuzin@aalto.fi
+
 Binghui Liu 			465580 	binghui.liu@aalto.fi
-Erik Berdonces Bonelo	463935	erik.berdoncesbonelo@aalto.fi
+
+Erik Berdonces Bonelo	        463935	erik.berdoncesbonelo@aalto.fi
 
 ## Goals and scope
 
@@ -52,6 +54,8 @@ Estimated workload: 3 ECTS * 3 persons * 27 hours = 243 hours
 		
 ## System overview
 The system consists three parts: one server, one middleware and one client. The server is based on Asterisk / VoIP Server that processes audio clip uploaded by end users. The server will handle the connections done through the websocket and will redirect the audio data to the proper output (such as speakers) or to a web client. The client is a web application based on HTML5 using web socket enable users to record and upload audio. After achieving the server-client structure, if time schedule allows, we will intergrate it into Spaceify as a Spacelet so we have a spatial dimension in the system.
+
+![Diagram](https://github.com/Sturgelose/CallFerence/blob/master/docs/Diagram.png)
 
 
 
