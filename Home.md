@@ -1,4 +1,3 @@
-# Project Plan
 ## Introduction
 
 The idea is to develop conference-voice system for indoor spaces to allow users interact with each other using their smartphones as microphones. 
